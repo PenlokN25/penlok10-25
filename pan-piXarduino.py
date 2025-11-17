@@ -9,10 +9,10 @@ import serial
 import threading
 
 # Inisialisasi pin relay (aktif LOW)
-relay_1 = OutputDevice(6, active_high=False, initial_value=False)#l1
-relay_2 = OutputDevice(9, active_high=False, initial_value=False)#l2
-relay_3 = OutputDevice(10, active_high=False, initial_value=False)#l3
-relay_4 = OutputDevice(19, active_high=False, initial_value=False)#lb
+relay_1 = OutputDevice(6, active_high=False, initial_value=False)#lb
+relay_2 = OutputDevice(9, active_high=False, initial_value=False)#l1
+relay_3 = OutputDevice(10, active_high=False, initial_value=False)#l2
+relay_4 = OutputDevice(19, active_high=False, initial_value=False)#l3
 
 # Hubungkan ke Arduino
 try:
